@@ -2,8 +2,6 @@
 
 Aplicacion movil desarrollada con Flutter para detectar enfermedades comunes del cafe a partir de imagenes de hojas usando un modelo TensorFlow Lite.
 
-Este proyecto fue creado como practica academica y portafolio estudiantil.
-
 ## Contexto del proyecto
 
 CoffeeVision fue pensado para personas del campo que tienen cafetales y un movil, pero que no siempre cuentan con buena conexion a internet.
@@ -122,13 +120,6 @@ Nota:
 ```bash
 flutter build apk --release --dart-define=SUPABASE_URL=TU_SUPABASE_URL --dart-define=SUPABASE_ANON_KEY=TU_SUPABASE_ANON_KEY
 ```
-
-## Capturas o demo
-
-Puedes agregar aqui:
-
-- GIF corto del flujo (captura -> prediccion -> detalle).
-- Capturas de pantalla de Home, Resultado e Historial.
 
 ## Estado del proyecto
 
